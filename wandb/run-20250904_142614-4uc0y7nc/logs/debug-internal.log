@@ -1,0 +1,7 @@
+{"time":"2025-09-04T14:26:16.9936581-04:00","level":"INFO","msg":"stream: starting","core version":"0.21.3"}
+{"time":"2025-09-04T14:26:17.5182959-04:00","level":"INFO","msg":"stream: created new stream","id":"4uc0y7nc"}
+{"time":"2025-09-04T14:26:17.5190514-04:00","level":"INFO","msg":"stream: started","id":"4uc0y7nc"}
+{"time":"2025-09-04T14:26:17.5197543-04:00","level":"INFO","msg":"handler: started","stream_id":"4uc0y7nc"}
+{"time":"2025-09-04T14:26:17.5197543-04:00","level":"INFO","msg":"sender: started","stream_id":"4uc0y7nc"}
+{"time":"2025-09-04T14:26:17.5197543-04:00","level":"INFO","msg":"writer: started","stream_id":"4uc0y7nc"}
+{"time":"2025-09-04T14:34:18.7992901-04:00","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/karunyainstitute/huggingface/4uc0y7nc/file_stream","body":"\n<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=#000000 bgcolor=#ffffff>\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</h2>\n<h2></h2>\n</body></html>\n"}

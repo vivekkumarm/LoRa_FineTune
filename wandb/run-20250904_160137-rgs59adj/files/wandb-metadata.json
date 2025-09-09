@@ -1,0 +1,28 @@
+{
+  "os":  "Windows-10-10.0.26100-SP0",
+  "python":  "CPython 3.11.9",
+  "startedAt":  "2025-09-04T20:01:37.531528Z",
+  "program":  "F:\\Code\\Great_Learn\\lora_fine.py",
+  "codePath":  "Great_Learn\\lora_fine.py",
+  "codePathLocal":  "lora_fine.py",
+  "git":  {
+    "remote":  "https://github.com/NoblQ/ai-coe-poc.git",
+    "commit":  "490262e52ee77c76bd8402601a83a230061f7249"
+  },
+  "email":  "mvivekkumar89@karunya.edu.in",
+  "root":  "F:\\Code\\Great_Learn",
+  "host":  "Vivekkumar_DeLL",
+  "executable":  "F:\\Code\\Great_Learn\\.venv\\Scripts\\python.exe",
+  "cpu_count":  16,
+  "cpu_count_logical":  22,
+  "disk":  {
+    "/":  {
+      "total":  "104856547328",
+      "used":  "16773849088"
+    }
+  },
+  "memory":  {
+    "total":  "16597598208"
+  },
+  "writerId":  "14d4gzvbafblktemaiuwykj5g3er6v55"
+}

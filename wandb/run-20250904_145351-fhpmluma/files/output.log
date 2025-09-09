@@ -1,0 +1,4 @@
+  0%|          | 0/3 [00:00<?, ?it/s]`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+100%|██████████| 3/3 [00:06<00:00,  2.32s/it]
+{'train_runtime': 10.8382, 'train_samples_per_second': 1.107, 'train_steps_per_second': 0.277, 'train_loss': 8.41485850016276, 'epoch': 3.0}
+Keyboard interruption in main thread... closing server.

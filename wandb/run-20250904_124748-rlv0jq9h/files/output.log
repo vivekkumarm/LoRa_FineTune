@@ -1,0 +1,43 @@
+  0%|          | 0/3 [00:00<?, ?it/s]`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+ERROR:__main__:Training failed: name 'str2optimizer32bit' is not defined
+INFO:__main__:Starting LoRA fine-tuning...
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\mapping_func.py:73: UserWarning: You are trying to modify a model with PEFT for a second time. If you want to reload the model with a different config, make sure to call `.unload()` before.
+  warnings.warn(
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\tuners\tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+trainable params: 4,325,376 || all params: 359,148,544 || trainable%: 1.2043
+Parameter 'function'=<function LoRAFineTuner.prepare_dataset.<locals>.tokenize_function at 0x00000157BDE4F880> of the transform datasets.arrow_dataset.Dataset._map_single couldn't be hashed properly, a random hash was used instead. Make sure your transforms and parameters are serializable with pickle or dill for the dataset fingerprinting and caching to work. If you reuse this transform, the caching mechanism will consider it to be different from the previous calls and recompute everything. This warning is only showed once. Subsequent hashing failures won't be showed.
+WARNING:datasets.fingerprint:Parameter 'function'=<function LoRAFineTuner.prepare_dataset.<locals>.tokenize_function at 0x00000157BDE4F880> of the transform datasets.arrow_dataset.Dataset._map_single couldn't be hashed properly, a random hash was used instead. Make sure your transforms and parameters are serializable with pickle or dill for the dataset fingerprinting and caching to work. If you reuse this transform, the caching mechanism will consider it to be different from the previous calls and recompute everything. This warning is only showed once. Subsequent hashing failures won't be showed.
+Map: 100%|██████████| 4/4 [00:00<00:00, 24.24 examples/s]
+INFO:__main__:Training started...00:00, 34.13 examples/s]
+  0%|          | 0/3 [03:40<?, ?it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]ERROR:__main__:Training failed: name 'str2optimizer32bit' is not defined
+INFO:__main__:Starting LoRA fine-tuning...
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\mapping_func.py:73: UserWarning: You are trying to modify a model with PEFT for a second time. If you want to reload the model with a different config, make sure to call `.unload()` before.
+  warnings.warn(
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\tuners\tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+trainable params: 4,325,376 || all params: 359,148,544 || trainable%: 1.2043
+Map: 100%|██████████| 4/4 [00:00<00:00, 66.33 examples/s]
+INFO:__main__:Training started...?, ? examples/s]
+  0%|          | 0/3 [01:03<?, ?it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]ERROR:__main__:Training failed: name 'str2optimizer32bit' is not defined
+INFO:__main__:Starting LoRA fine-tuning...
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\mapping_func.py:73: UserWarning: You are trying to modify a model with PEFT for a second time. If you want to reload the model with a different config, make sure to call `.unload()` before.
+  warnings.warn(
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\tuners\tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+trainable params: 4,325,376 || all params: 359,148,544 || trainable%: 1.2043
+Map: 100%|██████████| 4/4 [00:21<00:00,  5.30s/ examples]
+  0%|          | 0/3 [06:30<?, ?it/s]0,  5.29s/ examples]
+INFO:__main__:Training started...
+  0%|          | 0/3 [00:00<?, ?it/s]ERROR:__main__:Training failed: name 'str2optimizer32bit' is not defined
+INFO:__main__:Starting LoRA fine-tuning...
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\mapping_func.py:73: UserWarning: You are trying to modify a model with PEFT for a second time. If you want to reload the model with a different config, make sure to call `.unload()` before.
+  warnings.warn(
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\tuners\tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+trainable params: 4,325,376 || all params: 359,148,544 || trainable%: 1.2043
+
+Map:   0%|          | 0/4 [00:00<?, ? examples/s]
+Keyboard interruption in main thread... closing server.

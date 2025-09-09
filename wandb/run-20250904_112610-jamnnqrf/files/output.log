@@ -1,0 +1,2 @@
+  0%|          | 0/3 [00:00<?, ?it/s]ERROR:__main__:Training failed: name 'str2optimizer32bit' is not defined
+Keyboard interruption in main thread... closing server.

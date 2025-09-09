@@ -1,0 +1,58 @@
+  0%|          | 0/171 [00:00<?, ?it/s]Traceback (most recent call last):
+❌ Error during training: Unable to create tensor, you should probably activate truncation and/or padding with 'padding=True' 'truncation=True' to have batched tensors with the same length. Perhaps your features (`labels` in this case) have excessive nesting (inputs type `list` where type `int` is expected).
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\tokenization_utils_base.py", line 767, in convert_to_tensors
+    tensor = as_tensor(value)
+             ^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\tokenization_utils_base.py", line 729, in as_tensor
+    return torch.tensor(value)
+           ^^^^^^^^^^^^^^^^^^^
+ValueError: expected sequence of length 31 at dim 1 (got 29)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Code\Great_Learn\lora_fine.py", line 275, in <module>
+    main()
+  File "F:\Code\Great_Learn\lora_fine.py", line 249, in main
+    model, tokenizer = train_model()
+                       ^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\lora_fine.py", line 192, in train_model
+    trainer.train()
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\trainer.py", line 2328, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\trainer.py", line 2623, in _inner_training_loop
+    batch_samples, num_items_in_batch = self.get_batch_samples(epoch_iterator, num_batches, args.device)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\trainer.py", line 5581, in get_batch_samples
+    batch_samples.append(next(epoch_iterator))
+                         ^^^^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\accelerate\data_loader.py", line 567, in __iter__
+    current_batch = next(dataloader_iter)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 734, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 790, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 55, in fetch
+    return self.collate_fn(data)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\data\data_collator.py", line 46, in __call__
+    return self.torch_call(features)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\data\data_collator.py", line 1014, in torch_call
+    batch = pad_without_fast_tokenizer_warning(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\data\data_collator.py", line 67, in pad_without_fast_tokenizer_warning
+    padded = tokenizer.pad(*pad_args, **pad_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\tokenization_utils_base.py", line 3430, in pad
+    return BatchEncoding(batch_outputs, tensor_type=return_tensors)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\tokenization_utils_base.py", line 240, in __init__
+    self.convert_to_tensors(tensor_type=tensor_type, prepend_batch_axis=prepend_batch_axis)
+  File "F:\Code\Great_Learn\.venv\Lib\site-packages\transformers\tokenization_utils_base.py", line 783, in convert_to_tensors
+    raise ValueError(
+ValueError: Unable to create tensor, you should probably activate truncation and/or padding with 'padding=True' 'truncation=True' to have batched tensors with the same length. Perhaps your features (`labels` in this case) have excessive nesting (inputs type `list` where type `int` is expected).

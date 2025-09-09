@@ -1,0 +1,32 @@
+model:
+  base_model: "microsoft/DialoGPT-medium"
+  model_type: "causal_lm"
+  max_length: 512
+
+lora:
+  r: 8
+  lora_alpha: 32
+  lora_dropout: 0.1
+  target_modules:
+    - "q_proj"
+    - "v_proj"
+    - "k_proj"
+    - "o_proj"
+
+training:
+  num_epochs: 3
+  batch_size: 2
+  gradient_accumulation_steps: 4
+  learning_rate: 2e-4
+  warmup_ratio: 0.1
+  output_dir: "./customer_support_lora"
+
+inference:
+  max_new_tokens: 200
+  temperature: 0.7
+  do_sample: true
+  top_p: 0.9
+
+gradio:
+  server_name: "0.0.0.0"
+  server_port: 7860

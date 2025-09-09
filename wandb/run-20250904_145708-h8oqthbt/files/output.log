@@ -1,0 +1,14 @@
+  0%|          | 0/3 [00:00<?, ?it/s]`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+100%|██████████| 3/3 [00:05<00:00,  1.96s/it]
+{'train_runtime': 9.9058, 'train_samples_per_second': 1.211, 'train_steps_per_second': 0.303, 'train_loss': 8.414035161336264, 'epoch': 3.0}
+INFO:__main__:Starting LoRA fine-tuning...
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\mapping_func.py:73: UserWarning: You are trying to modify a model with PEFT for a second time. If you want to reload the model with a different config, make sure to call `.unload()` before.
+  warnings.warn(
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\tuners\tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+trainable params: 4,325,376 || all params: 359,148,544 || trainable%: 1.2043
+Map: 100%|██████████| 10/10 [00:00<00:00, 51.75 examples/s]
+INFO:__main__:Training started...
+100%|██████████| 9/9 [00:22<00:00,  2.50s/it]
+{'train_runtime': 22.5825, 'train_samples_per_second': 1.328, 'train_steps_per_second': 0.399, 'train_loss': 11.715621948242188, 'epoch': 3.0}
+Keyboard interruption in main thread... closing server.

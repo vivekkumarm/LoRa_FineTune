@@ -1,0 +1,12 @@
+{"time":"2025-09-04T11:20:39.3369779-04:00","level":"INFO","msg":"stream: starting","core version":"0.21.3"}
+{"time":"2025-09-04T11:20:39.7658585-04:00","level":"INFO","msg":"stream: created new stream","id":"dqnhd98p"}
+{"time":"2025-09-04T11:20:39.7658585-04:00","level":"INFO","msg":"handler: started","stream_id":"dqnhd98p"}
+{"time":"2025-09-04T11:20:39.7658585-04:00","level":"INFO","msg":"stream: started","id":"dqnhd98p"}
+{"time":"2025-09-04T11:20:39.7658585-04:00","level":"INFO","msg":"sender: started","stream_id":"dqnhd98p"}
+{"time":"2025-09-04T11:20:39.7658585-04:00","level":"INFO","msg":"writer: started","stream_id":"dqnhd98p"}
+{"time":"2025-09-04T11:22:30.2971025-04:00","level":"INFO","msg":"stream: closing","id":"dqnhd98p"}
+{"time":"2025-09-04T11:22:30.8106631-04:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-09-04T11:22:52.4121202-04:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/karunyainstitute/huggingface/dqnhd98p/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-09-04T11:23:02.8070259-04:00","level":"INFO","msg":"handler: closed","stream_id":"dqnhd98p"}
+{"time":"2025-09-04T11:23:02.8078755-04:00","level":"INFO","msg":"sender: closed","stream_id":"dqnhd98p"}
+{"time":"2025-09-04T11:23:02.8078755-04:00","level":"INFO","msg":"stream: closed","id":"dqnhd98p"}

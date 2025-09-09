@@ -1,0 +1,11 @@
+{"time":"2025-09-04T15:21:19.1398284-04:00","level":"INFO","msg":"stream: starting","core version":"0.21.3"}
+{"time":"2025-09-04T15:21:19.4113559-04:00","level":"INFO","msg":"stream: created new stream","id":"cajol2wx"}
+{"time":"2025-09-04T15:21:19.4118652-04:00","level":"INFO","msg":"stream: started","id":"cajol2wx"}
+{"time":"2025-09-04T15:21:19.4118652-04:00","level":"INFO","msg":"handler: started","stream_id":"cajol2wx"}
+{"time":"2025-09-04T15:21:19.4126064-04:00","level":"INFO","msg":"writer: started","stream_id":"cajol2wx"}
+{"time":"2025-09-04T15:21:19.4126064-04:00","level":"INFO","msg":"sender: started","stream_id":"cajol2wx"}
+{"time":"2025-09-04T15:37:26.2933583-04:00","level":"INFO","msg":"stream: closing","id":"cajol2wx"}
+{"time":"2025-09-04T15:37:26.7220459-04:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-09-04T15:37:27.0248918-04:00","level":"INFO","msg":"sender: closed","stream_id":"cajol2wx"}
+{"time":"2025-09-04T15:37:27.0256508-04:00","level":"INFO","msg":"handler: closed","stream_id":"cajol2wx"}
+{"time":"2025-09-04T15:37:27.0256508-04:00","level":"INFO","msg":"stream: closed","id":"cajol2wx"}

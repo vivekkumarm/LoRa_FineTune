@@ -1,0 +1,40 @@
+  0%|          | 0/171 [00:00<?, ?it/s]`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+100%|██████████| 171/171 [12:52<00:00,  4.52s/it]
+{'loss': 8.3237, 'grad_norm': 4.185280799865723, 'learning_rate': 0.00047368421052631577, 'epoch': 0.18}
+{'loss': 4.3879, 'grad_norm': 3.751337766647339, 'learning_rate': 0.0004444444444444444, 'epoch': 0.36}
+{'loss': 2.4857, 'grad_norm': 2.3544797897338867, 'learning_rate': 0.0004152046783625731, 'epoch': 0.53}
+{'loss': 1.5691, 'grad_norm': 2.504862070083618, 'learning_rate': 0.00038596491228070175, 'epoch': 0.71}
+{'loss': 0.8989, 'grad_norm': 2.176558017730713, 'learning_rate': 0.0003567251461988304, 'epoch': 0.89}
+{'loss': 0.5788, 'grad_norm': 1.7669669389724731, 'learning_rate': 0.00032748538011695904, 'epoch': 1.05}
+{'loss': 0.39, 'grad_norm': 1.2682521343231201, 'learning_rate': 0.0002982456140350877, 'epoch': 1.23}
+{'loss': 0.2693, 'grad_norm': 1.024142861366272, 'learning_rate': 0.0002690058479532164, 'epoch': 1.41}
+{'loss': 0.1961, 'grad_norm': 1.0127019882202148, 'learning_rate': 0.00023976608187134503, 'epoch': 1.59}
+{'loss': 0.1303, 'grad_norm': 0.7939592599868774, 'learning_rate': 0.00021052631578947367, 'epoch': 1.76}
+{'loss': 0.1162, 'grad_norm': 0.9300877451896667, 'learning_rate': 0.00018128654970760234, 'epoch': 1.94}
+{'loss': 0.0969, 'grad_norm': 1.122459053993225, 'learning_rate': 0.00015204678362573098, 'epoch': 2.11}
+{'loss': 0.0982, 'grad_norm': 0.6160340309143066, 'learning_rate': 0.00012280701754385965, 'epoch': 2.28}
+{'loss': 0.0867, 'grad_norm': 0.6432744860649109, 'learning_rate': 9.35672514619883e-05, 'epoch': 2.46}
+{'loss': 0.084, 'grad_norm': 0.509751558303833, 'learning_rate': 6.432748538011695e-05, 'epoch': 2.64}
+{'loss': 0.0834, 'grad_norm': 0.7000187635421753, 'learning_rate': 3.508771929824561e-05, 'epoch': 2.82}
+{'loss': 0.0857, 'grad_norm': 0.41051825881004333, 'learning_rate': 5.8479532163742686e-06, 'epoch': 3.0}
+{'train_runtime': 779.6506, 'train_samples_per_second': 3.463, 'train_steps_per_second': 0.219, 'train_loss': 1.1632060761514462, 'epoch': 3.0}
+Saving model...
+✅ Model saved to ./lora-finetuned-model
+
+🧪 Testing the fine-tuned model
+==============================
+
+Prompt: Human: How do I start learning machine learning?
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Response:
+Assistant: Start with Python basics, practice coding daily, build small projects, and join coding communities.
+
+Prompt: Human: What's the secret to success?
+Response:
+Assistant: Create a schedule, eliminate distractions, take regular breaks, and review material consistently.
+
+Prompt: Human: How can I be more productive?
+Response:
+Assistant: Practice active listening, read more books, engage in conversations, and seek feedback regularly.
+
+🎉 Fine-tuning completed successfully!

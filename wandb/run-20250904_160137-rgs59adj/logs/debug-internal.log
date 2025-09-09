@@ -1,0 +1,11 @@
+{"time":"2025-09-04T16:01:39.8659288-04:00","level":"INFO","msg":"stream: starting","core version":"0.21.3"}
+{"time":"2025-09-04T16:01:40.1551803-04:00","level":"INFO","msg":"stream: created new stream","id":"rgs59adj"}
+{"time":"2025-09-04T16:01:40.1558456-04:00","level":"INFO","msg":"stream: started","id":"rgs59adj"}
+{"time":"2025-09-04T16:01:40.1558456-04:00","level":"INFO","msg":"handler: started","stream_id":"rgs59adj"}
+{"time":"2025-09-04T16:01:40.156494-04:00","level":"INFO","msg":"writer: started","stream_id":"rgs59adj"}
+{"time":"2025-09-04T16:01:40.156494-04:00","level":"INFO","msg":"sender: started","stream_id":"rgs59adj"}
+{"time":"2025-09-04T16:10:57.4923414-04:00","level":"INFO","msg":"stream: closing","id":"rgs59adj"}
+{"time":"2025-09-04T16:10:57.9482365-04:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-09-04T16:10:58.1069313-04:00","level":"INFO","msg":"sender: closed","stream_id":"rgs59adj"}
+{"time":"2025-09-04T16:10:58.1069313-04:00","level":"INFO","msg":"handler: closed","stream_id":"rgs59adj"}
+{"time":"2025-09-04T16:10:58.1069313-04:00","level":"INFO","msg":"stream: closed","id":"rgs59adj"}

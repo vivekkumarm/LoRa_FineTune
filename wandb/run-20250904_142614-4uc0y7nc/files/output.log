@@ -1,0 +1,35 @@
+  0%|          | 0/3 [00:00<?, ?it/s]`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+100%|██████████| 3/3 [00:06<00:00,  2.24s/it]
+{'train_runtime': 11.1185, 'train_samples_per_second': 1.079, 'train_steps_per_second': 0.27, 'train_loss': 8.418991088867188, 'epoch': 3.0}
+INFO:__main__:Starting LoRA fine-tuning...
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\mapping_func.py:73: UserWarning: You are trying to modify a model with PEFT for a second time. If you want to reload the model with a different config, make sure to call `.unload()` before.
+  warnings.warn(
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\tuners\tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+trainable params: 4,325,376 || all params: 359,148,544 || trainable%: 1.2043
+Map: 100%|██████████| 4/4 [00:00<00:00, 30.02 examples/s]
+INFO:__main__:Training started...
+100%|██████████| 10/10 [00:15<00:00,  1.52s/it]
+{'train_runtime': 15.2454, 'train_samples_per_second': 2.624, 'train_steps_per_second': 0.656, 'train_loss': 7.653362274169922, 'epoch': 10.0}
+INFO:__main__:Starting LoRA fine-tuning...
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\mapping_func.py:73: UserWarning: You are trying to modify a model with PEFT for a second time. If you want to reload the model with a different config, make sure to call `.unload()` before.
+  warnings.warn(
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\tuners\tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+trainable params: 4,325,376 || all params: 359,148,544 || trainable%: 1.2043
+Map: 100%|██████████| 6/6 [00:00<00:00, 32.70 examples/s]
+INFO:__main__:Training started...
+100%|██████████| 20/20 [00:26<00:00,  1.32s/it]
+{'train_runtime': 26.4309, 'train_samples_per_second': 2.27, 'train_steps_per_second': 0.757, 'train_loss': 7.713970184326172, 'epoch': 10.0}
+INFO:__main__:Starting LoRA fine-tuning...
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\mapping_func.py:73: UserWarning: You are trying to modify a model with PEFT for a second time. If you want to reload the model with a different config, make sure to call `.unload()` before.
+  warnings.warn(
+F:\Code\Great_Learn\.venv\Lib\site-packages\peft\tuners\tuners_utils.py:196: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+trainable params: 6,217,728 || all params: 361,040,896 || trainable%: 1.7222
+Map: 100%|██████████| 2/2 [00:00<00:00, 16.71 examples/s]
+INFO:__main__:Training started...
+A ConfigError was raised whilst setting the number of model parameters in Weights & Biases config.
+100%|██████████| 10/10 [00:17<00:00,  1.76s/it]
+{'train_runtime': 17.6306, 'train_samples_per_second': 1.134, 'train_steps_per_second': 0.567, 'train_loss': 7.792971801757813, 'epoch': 10.0}
+Keyboard interruption in main thread... closing server.

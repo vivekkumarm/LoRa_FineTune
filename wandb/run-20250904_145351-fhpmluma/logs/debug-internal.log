@@ -1,0 +1,11 @@
+{"time":"2025-09-04T14:53:54.1248293-04:00","level":"INFO","msg":"stream: starting","core version":"0.21.3"}
+{"time":"2025-09-04T14:53:54.6128199-04:00","level":"INFO","msg":"stream: created new stream","id":"fhpmluma"}
+{"time":"2025-09-04T14:53:54.6128199-04:00","level":"INFO","msg":"stream: started","id":"fhpmluma"}
+{"time":"2025-09-04T14:53:54.6135571-04:00","level":"INFO","msg":"writer: started","stream_id":"fhpmluma"}
+{"time":"2025-09-04T14:53:54.6135571-04:00","level":"INFO","msg":"sender: started","stream_id":"fhpmluma"}
+{"time":"2025-09-04T14:53:54.6135571-04:00","level":"INFO","msg":"handler: started","stream_id":"fhpmluma"}
+{"time":"2025-09-04T14:55:29.7707941-04:00","level":"INFO","msg":"stream: closing","id":"fhpmluma"}
+{"time":"2025-09-04T14:55:30.1369573-04:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-09-04T14:55:30.4004869-04:00","level":"INFO","msg":"handler: closed","stream_id":"fhpmluma"}
+{"time":"2025-09-04T14:55:30.4004869-04:00","level":"INFO","msg":"sender: closed","stream_id":"fhpmluma"}
+{"time":"2025-09-04T14:55:30.4004869-04:00","level":"INFO","msg":"stream: closed","id":"fhpmluma"}

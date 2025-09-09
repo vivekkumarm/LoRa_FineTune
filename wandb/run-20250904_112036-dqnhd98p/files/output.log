@@ -1,0 +1,2 @@
+  0%|          | 0/3 [00:00<?, ?it/s]ERROR:__main__:Training failed: Unable to create tensor, you should probably activate truncation and/or padding with 'padding=True' 'truncation=True' to have batched tensors with the same length. Perhaps your features (`labels` in this case) have excessive nesting (inputs type `list` where type `int` is expected).
+Keyboard interruption in main thread... closing server.

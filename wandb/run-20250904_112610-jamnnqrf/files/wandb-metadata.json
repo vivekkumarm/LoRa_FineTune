@@ -1,0 +1,28 @@
+{
+  "os":  "Windows-10-10.0.26100-SP0",
+  "python":  "CPython 3.11.9",
+  "startedAt":  "2025-09-04T15:26:10.997394Z",
+  "program":  "F:\\Code\\Great_Learn\\Fine-tuning_Interface.py",
+  "codePath":  "Great_Learn\\Fine-tuning_Interface.py",
+  "codePathLocal":  "Fine-tuning_Interface.py",
+  "git":  {
+    "remote":  "https://github.com/NoblQ/ai-coe-poc.git",
+    "commit":  "490262e52ee77c76bd8402601a83a230061f7249"
+  },
+  "email":  "mvivekkumar89@karunya.edu.in",
+  "root":  "F:\\Code\\Great_Learn",
+  "host":  "Vivekkumar_DeLL",
+  "executable":  "F:\\Code\\Great_Learn\\.venv\\Scripts\\python.exe",
+  "cpu_count":  16,
+  "cpu_count_logical":  22,
+  "disk":  {
+    "/":  {
+      "total":  "104856547328",
+      "used":  "16352030720"
+    }
+  },
+  "memory":  {
+    "total":  "16597598208"
+  },
+  "writerId":  "ti26h9qwglllso6rgx68w1xdky2kq091"
+}
